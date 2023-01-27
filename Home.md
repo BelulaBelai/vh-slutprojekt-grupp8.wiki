@@ -122,5 +122,8 @@ h1:after {
 ```
 _Josefins_ contribution:
 ```html 
+ <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
  <h1 class="animate__animated animate__zoomInDown">ForkIt message app</h1>
 ```
