@@ -69,7 +69,7 @@ _Elonoras_ contribution:
 }
 ``` 
 
-_Louise contribution: 
+_Louise_ contribution: 
 ```css 
 h1 {
   width: 35vw;
